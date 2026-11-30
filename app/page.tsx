@@ -6,7 +6,7 @@ const personColors = {
 
 
 export default function Home() {
-  const weekOfMonth = "NOV 16"
+  const weekOfMonth = "NOV 30"
 
   const schedule = [
     {
@@ -18,7 +18,7 @@ export default function Home() {
     {
       day: "Tuesday",
       assignments: [
-        { location: "School", person: "Hazel" },
+        { location: "School", person: "Cristian" },
       ],
     },
     {
@@ -35,19 +35,19 @@ export default function Home() {
     },{
       day: "Friday",
       assignments: [
-        { location: "School", person: "Cristian" },
+        { location: "School", person: "Hazel" },
       ],
     },{
-      day: "Saturday",
+      day: "Saturday (maybe)",
       assignments: [
         { location: "Park", person: "Ric" },
-        { location: "School", person: "Cristian" },
+        { location: "School", person: "Hazel" },
       ],
     },{
       day: "Sunday",
       assignments: [
         { location: "Park", person: "Ric" },
-        { location: "School", person: "Hazel" },
+        { location: "School", person: "Cristian" },
       ],
     },
   ];
