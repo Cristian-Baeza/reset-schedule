@@ -30,24 +30,24 @@ export default function Home() {
     {
       day: "Thursday",
       assignments: [
-        { location: "School", person: "Hazel" },
+        { location: "School", person: "Cancelled" },
       ],
     },{
       day: "Friday",
       assignments: [
-        { location: "School", person: "Hazel" },
+        { location: "School", person: "Cancelled" },
       ],
     },{
-      day: "Saturday (maybe)",
+      day: "Saturday",
       assignments: [
         { location: "Park", person: "Ric" },
-        { location: "School", person: "Hazel" },
+        { location: "School", person: "Cancelled" },
       ],
     },{
       day: "Sunday",
       assignments: [
         { location: "Park", person: "Ric" },
-        { location: "School", person: "Cristian" },
+        { location: "School", person: "Hazel" },
       ],
     },
   ];
