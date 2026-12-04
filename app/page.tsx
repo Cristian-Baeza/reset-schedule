@@ -35,6 +35,7 @@ export default function Home() {
     },{
       day: "Friday",
       assignments: [
+        { location: "Park", person: "Hazel" },
         { location: "School", person: "Cancelled" },
       ],
     },{
